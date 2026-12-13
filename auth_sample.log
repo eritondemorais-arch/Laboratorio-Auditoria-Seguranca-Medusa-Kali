@@ -1,0 +1,8 @@
+# Dados inteiramente fictícios, reservados para teste do analisador
+2026-12-13T10:00:00Z service=ftp user=aluno1 src=192.0.2.10 result=fail
+2026-12-13T10:00:10Z service=ftp user=aluno1 src=192.0.2.10 result=fail
+2026-12-13T10:00:20Z service=ftp user=aluno1 src=192.0.2.10 result=fail
+2026-12-13T10:00:30Z service=ftp user=aluno2 src=192.0.2.10 result=fail
+2026-12-13T10:00:40Z service=ftp user=aluno3 src=192.0.2.10 result=fail
+2026-12-13T10:01:00Z service=web user=aluno1 src=192.0.2.20 result=success
+2026-12-13T10:02:00Z service=smb user=aluno2 src=192.0.2.30 result=fail
